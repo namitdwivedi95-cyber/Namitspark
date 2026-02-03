@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Surprise 💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      max-width: 400px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+      animation: fadeIn 1.5s ease;
+    }
+
+    h2 {
+      color: #d6336c;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      background: #ff4d6d;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    .message {
+      display: none;
+      margin-top: 20px;
+      font-size: 18px;
+      color: #333;
+      line-height: 1.5;
+      animation: reveal 1.2s ease forwards;
+    }
+
+    @keyframes reveal {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>💝 A Little Surprise 💝</h2>
+    <p>Something special is waiting for you…</p>
+    <button onclick="reveal()">Tap to Reveal</button>
+
+    <div class="message" id="msg">
+      Hello love,<br><br>
+      A pampering session waits for you tomorrow at manya salon 11am.<br><br>
+      Enjoy the day at manya’s and hope you like the surprise 💖
+    </div>
+  </div>
+
+  <script>
+    function reveal() {
+      document.querySelector("button").style.display = "none";
+      document.getElementById("msg").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
